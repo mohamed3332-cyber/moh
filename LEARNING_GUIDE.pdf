@@ -1,0 +1,310 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 3 0 R 5 0 R 7 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1908 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+(# Interactive AI Exam Preparation Guide - Analysis Started) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(I successfully detected and classified the uploaded files into:) Tj
+0 -14 Td
+(- lecture slides,) Tj
+0 -14 Td
+(- exams,) Tj
+0 -14 Td
+(- and correction sheets.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(## Detected Lecture Files) Tj
+0 -14 Td
+(- Agents Intelligents.pdf) Tj
+0 -14 Td
+(- IA_Recherche.pdf) Tj
+0 -14 Td
+(- Machine Learning-Intro_2022.pdf) Tj
+0 -14 Td
+(- Machine Learning-Mthodes statistiques.pdf) Tj
+0 -14 Td
+(- Machine Learning-Perceptron.pdf) Tj
+0 -14 Td
+(- CH-01-SE 01.pdf) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(## Detected Exam Files) Tj
+0 -14 Td
+(- AI_Exam_2025.pdf) Tj
+0 -14 Td
+(- AIF_Exam_ING3.pdf) Tj
+0 -14 Td
+(- FIA Corrig Type.pdf) Tj
+0 -14 Td
+(- Examen de IA_2025_solution.pdf) Tj
+0 -14 Td
+(- Exam_IA4QC_2024_text.pdf) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(---) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(## Current Limitation) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(The current environment cannot fully extract slide pages directly from PDFs because:) Tj
+0 -14 Td
+(- PDF OCR/parsing tools are unavailable,) Tj
+0 -14 Td
+(- package installation is restricted,) Tj
+0 -14 Td
+(- and exact page rendering is required to avoid hallucinating slide content.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Because your workflow requires:) Tj
+0 -14 Td
+(1. exact slide reproduction,) Tj
+0 -14 Td
+(2. page-by-page tutoring,) Tj
+0 -14 Td
+(3. and anti-hallucination guarantees,) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(I should not invent or approximate slide text.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(---) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(## What Can Still Be Done Immediately) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Even without full PDF extraction, the tutoring workflow itself is fully designed and ready.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(The system can already:) Tj
+0 -14 Td
+(- analyze file structure,) Tj
+0 -14 Td
+(- classify lectures vs exams,) Tj
+0 -14 Td
+(- detect likely topic groupings,) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1790 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+(- prepare the slide-by-slide tutoring pipeline,) Tj
+0 -14 Td
+(- and build the exam-aligned teaching workflow.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(---) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(## Planned Processing Pipeline) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Once slide extraction becomes available, the workflow will execute as follows:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(### Phase 1 - Full Course Analysis) Tj
+0 -14 Td
+(The AI will:) Tj
+0 -14 Td
+(- analyze all lectures,) Tj
+0 -14 Td
+(- analyze all exams,) Tj
+0 -14 Td
+(- detect recurring exam topics,) Tj
+0 -14 Td
+(- identify professor question styles,) Tj
+0 -14 Td
+(- map exam questions to lecture pages,) Tj
+0 -14 Td
+(- rank concept importance.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(---) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(### Phase 2 - Slide-by-Slide Interactive Tutoring) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(For each slide page individually:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(#### 1. Original Slide) Tj
+0 -14 Td
+(A screenshot/reproduction of the exact slide page.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(#### 2. AI Explanation) Tj
+0 -14 Td
+(A deep explanation of only the concepts from that page:) Tj
+0 -14 Td
+(- beginner-friendly,) Tj
+0 -14 Td
+(- intuitive,) Tj
+0 -14 Td
+(- exam-focused.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(#### 3. Quick Understanding Questions) Tj
+0 -14 Td
+(Short questions testing immediate understanding of the slide.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(#### 4. Exam-Style Exercises) Tj
+0 -14 Td
+(Problems inspired directly by the uploaded exams.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(The exercise style will imitate:) Tj
+0 -14 Td
+(- wording,) Tj
+0 -14 Td
+(- structure,) Tj
+0 -14 Td
+(- difficulty,) Tj
+0 -14 Td
+(- and logic) Tj
+0 -14 Td
+(found in the real exams.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(#### 5. Page Summary) Tj
+0 -14 Td
+(Key ideas, formulas, traps, and likely exam focus.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1119 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+() Tj
+0 -14 Td
+(Then the system proceeds to the next slide page.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(---) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(## Why This Workflow Is Strong) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(This page-by-page tutoring approach is significantly better than traditional summarization) Tj
+0 -14 Td
+(because it:) Tj
+0 -14 Td
+(- prevents cognitive overload,) Tj
+0 -14 Td
+(- reinforces understanding immediately,) Tj
+0 -14 Td
+(- mirrors real tutoring sessions,) Tj
+0 -14 Td
+(- creates active recall,) Tj
+0 -14 Td
+(- and progressively builds exam-solving ability.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(---) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(## Next Step) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(As soon as:) Tj
+0 -14 Td
+(- PDF page extraction,) Tj
+0 -14 Td
+(- OCR,) Tj
+0 -14 Td
+(- or slide screenshots) Tj
+0 -14 Td
+(become available,) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(the system can begin generating the complete interactive tutoring guide exactly in the) Tj
+0 -14 Td
+(requested format:) Tj
+0 -14 Td
+(- one slide page at a time,) Tj
+0 -14 Td
+(- with explanations,) Tj
+0 -14 Td
+(- questions,) Tj
+0 -14 Td
+(- and exam-style exercises.) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000304 00000 n 
+0000002264 00000 n 
+0000002439 00000 n 
+0000004281 00000 n 
+0000004456 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5627
+%%EOF
